@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perpustakaan Tenas Effendy | Dispusip Kota Pekanbaru</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Warna biru-putih mengikuti logo Dispusip */
+    header, footer { background: #0b4f8a; color: #fff; }
+    footer a { color: #fff; }
+    nav { background: #08395f; }
+    nav a { color: #fff; }
+    h2, h3 { color: #0b4f8a; }
+    footer h2 { color: #fff; }
+    .tombol { background: #0b4f8a; color: #fff; border-color: #0b4f8a; }
+    header .tombol { background: #fff; color: #0b4f8a; }
+    .tombol-garis { color: #0b4f8a; border-color: #0b4f8a; }
+  </style>
+</head>
+<body>
+
+  <header id="home">
+    <h1>Perpustakaan Tenas Effendy</h1>
+    <p>Dinas Perpustakaan dan Kearsipan Kota Pekanbaru</p>
+    <a class="tombol" href="#opac">Telusuri Koleksi</a>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#profil">Profil</a>
+    <a href="#layanan">Layanan</a>
+    <a href="#opac">OPAC</a>
+    <a href="#peminjaman">Peminjaman</a>
+    <a href="#digital">Layanan Digital</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <section id="profil">
+    <h2>Profil Dispusip Kota Pekanbaru</h2>
+    <p><strong>Visi:</strong> Mewujudkan Pekanbaru cerdas melalui gemar membaca dan sadar tertib arsip.</p>
+    <p>Cikal bakal dinas ini adalah perpustakaan di Bagian Humas Sekretariat Daerah Kota Pekanbaru serta Kantor Arsip yang dibentuk pada tahun 2001. Keduanya berkembang menjadi Kantor Perpustakaan dan Arsip (2008), Dinas Perpustakaan dan Arsip (2013), lalu Dinas Perpustakaan dan Kearsipan (2016).</p>
+    <p>Dispusip mengelola Perpustakaan Tenas Effendy, mobil perpustakaan keliling, taman bacaan masyarakat, Pojok Baca Digital, perpustakaan digital iPekanbaru, dan Unit Pengelola Arsip Statis.</p>
+
+    <h3>Galeri Foto</h3>
+    <div class="galeri">
+      <figure>
+        <img src="gambar1.jpeg" alt="Gedung Perpustakaan Tenas Effendy Pekanbaru">
+        <figcaption>Gedung Perpustakaan</figcaption>
+      </figure>
+      <figure>
+        <img src="gambar3.jpeg" alt="Ruang baca Perpustakaan Tenas Effendy">
+        <figcaption>Ruang Baca</figcaption>
+      </figure>
+      <figure>
+        <img src="gambar2.jpeg" alt="Rak koleksi dan meja layanan">
+        <figcaption>Rak Koleksi dan Meja Layanan</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="layanan">
+    <h2>Layanan</h2>
+    <div class="kartu-layanan">
+      <div>
+        <span>01</span><h3>Peminjaman dan Pengembalian</h3>
+        <p>Pinjam, kembalikan, dan perpanjang koleksi</p>
+        <button type="button" class="tombol kecil" data-buka="modalSirkulasi">Buka Layanan</button>
+      </div>
+      <div>
+        <span>02</span><h3>Katalog Online</h3>
+        <p>Telusuri koleksi perpustakaan</p>
+        <button type="button" class="tombol kecil" data-buka="modalKatalog">Buka Layanan</button>
+      </div>
+      <div><span>03</span><h3>Baca di Tempat dan Referensi</h3><p>Membaca dan mencari koleksi rujukan di perpustakaan</p></div>
+      <div><span>04</span><h3>Kartu Anggota</h3><p>Pendaftaran anggota perpustakaan</p>
+        <a class="tombol kecil" href="https://pustaka.pekanbaru.go.id/Tenas.Efendy/pendaftaran" target="_blank" rel="noopener">Daftar</a></div>
+      <div><span>05</span><h3>Perpustakaan Keliling</h3><p>Kunjungan mobil perpustakaan ke sekolah, instansi, dan masyarakat</p>
+        <a class="tombol kecil" href="https://dispusipda.pekanbaru.go.id/sipusiaga/" target="_blank" rel="noopener">SIPUSIAGA</a></div>
+      <div><span>06</span><h3>Kreativitas Anak dan Story Telling</h3><p>Permainan edukatif dan mendongeng untuk anak</p></div>
+      <div><span>07</span><h3>Pembinaan Perpustakaan</h3><p>Pendampingan perpustakaan sekolah, instansi, dan masyarakat</p></div>
+      <div><span>08</span><h3>Internet dan Koleksi Digital</h3><p>Komputer, Wi-Fi, dan akses iPekanbaru</p></div>
+    </div>
+  </section>
+
+  <section id="opac">
+    <h2>OPAC dan Koleksi</h2>
+    <p>OPAC (Open Public Access Catalog) digunakan untuk menelusuri koleksi buku di Perpustakaan Tenas Effendy.</p>
+    <p class="catatan">Data koleksi di bawah ini adalah contoh untuk keperluan tugas, bukan data asli Dispusip Kota Pekanbaru.</p>
+
+    <div class="statistik">
+      <div><strong id="statTotal">0</strong><span>Total koleksi</span></div>
+      <div><strong id="statTersedia">0</strong><span>Tersedia</span></div>
+      <div><strong id="statDipinjam">0</strong><span>Dipinjam</span></div>
+    </div>
+
+    <div class="alat-cari">
+      <input type="text" id="cari" placeholder="Cari judul atau penulis...">
+      <select id="filterKategori">
+        <option value="Semua">Semua kategori</option>
+      </select>
+    </div>
+
+    <div id="daftarBuku" class="grid-buku"></div>
+
+    <p><a class="tombol-garis" href="https://pustaka.pekanbaru.go.id/" target="_blank" rel="noopener">Buka OPAC Resmi</a></p>
+  </section>
+
+  <section id="peminjaman">
+    <h2>Peminjaman Buku</h2>
+    <ol>
+      <li>Daftar sebagai anggota Perpustakaan Tenas Effendy.</li>
+      <li>Telusuri koleksi lewat OPAC, lalu ambil buku dari rak.</li>
+      <li>Bawa buku ke meja layanan dan tunjukkan kartu anggota.</li>
+      <li>Petugas mencatat peminjaman, lalu kembalikan buku sebelum jatuh tempo.</li>
+    </ol>
+    <p>Ketentuan jumlah dan lama peminjaman mengikuti peraturan resmi perpustakaan.</p>
+
+    <h3>Formulir Peminjaman Online (Contoh)</h3>
+    <form id="formPinjam">
+      <label for="pilihBuku">Pilih buku (yang tersedia)</label>
+      <select id="pilihBuku" required></select>
+
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" required>
+
+      <label for="nim">NIM </label>
+      <input type="text" id="nim" required>
+
+      <label for="tanggal">Tanggal pinjam</label>
+      <input type="date" id="tanggal" required>
+
+      <button type="submit" class="tombol">Pinjam Buku</button>
+    </form>
+    <p id="pesan" class="pesan"></p>
+
+    <h3>Daftar Peminjaman</h3>
+    <div class="tabel-bungkus">
+      <table>
+        <thead>
+          <tr><th>Judul</th><th>Nama</th><th>Tanggal</th><th>Status</th><th>Aksi</th></tr>
+        </thead>
+        <tbody id="isiPinjam"></tbody>
+      </table>
+    </div>
+    <p class="catatan">Data peminjaman disimpan di browser perangkat ini.</p>
+    <button type="button" id="hapusSemua" class="tombol-abu">Hapus semua data peminjaman</button>
+  </section>
+
+  <section id="digital">
+    <h2>Layanan Digital</h2>
+    <ul>
+      <li><a href="https://ipekanbaru.moco.co.id/" target="_blank" rel="noopener">iPekanbaru</a>: perpustakaan digital</li>
+      <li><a href="https://pustaka.pekanbaru.go.id/Tenas.Effendy/repository/" target="_blank" rel="noopener">Repository</a></li>
+      <li><a href="http://memorabilia.perpustakaanterbaik.com/" target="_blank" rel="noopener">Memorabilia</a>: arsip foto Pekanbaru tempo dulu</li>
+      <li><a href="http://membara.perpustakaanterbaik.com/" target="_blank" rel="noopener">Membara</a>: membaca buku bersuara</li>
+      <li><a href="https://app.lapentor.com/sphere/dispusip" target="_blank" rel="noopener">Virtual Tour</a> gedung Dispusip</li>
+      <li><a href="https://www.lapor.go.id/" target="_blank" rel="noopener">LAPOR!</a>: aspirasi dan pengaduan</li>
+    </ul>
+  </section>
+
+  <footer id="kontak">
+    <h2>Kontak</h2>
+    <p>Perpustakaan Tenas Effendy, Jl. Dr. Sutomo No. 1, Pekanbaru, Riau</p>
+    <p>
+      <a href="https://www.instagram.com/dispusippku/" target="_blank" rel="noopener">Instagram</a> |
+      <a href="https://www.facebook.com/dispusip.pekanbaru.35" target="_blank" rel="noopener">Facebook</a> |
+      <a href="https://www.youtube.com/@dispusippku" target="_blank" rel="noopener">YouTube</a> |
+      <a href="https://twitter.com/DispusipPKU" target="_blank" rel="noopener">X (Twitter)</a>
+    </p>
+    <p>Nur Hafizah | 2026</p>
+  </footer>
+
+  <!-- Jendela Layanan Sirkulasi -->
+  <div class="modal" id="modalSirkulasi" role="dialog" aria-modal="true" aria-labelledby="judulSirkulasi" hidden>
+    <div class="modal-isi">
+      <button type="button" class="modal-tutup" data-tutup aria-label="Tutup">&times;</button>
+      <h2 id="judulSirkulasi">Peminjaman dan Pengembalian</h2>
+      <p>Layanan bagi anggota untuk meminjam, mengembalikan, dan memperpanjang pinjaman koleksi.</p>
+
+      <h3>Cek Peminjaman Saya</h3>
+      <div class="alat-cari">
+        <input type="text" id="cekKata" placeholder="Masukkan nama atau NIM...">
+        <button type="button" class="tombol" id="cekTombol">Cek</button>
+      </div>
+      <div id="hasilCek" class="hasil-daftar"></div>
+
+      <div class="aksi-modal">
+        <button type="button" class="tombol" id="keFormPinjam">Pinjam Buku</button>
+        <button type="button" class="tombol-garis" id="keDaftarPinjam">Lihat Semua Peminjaman</button>
+      </div>
+      <p class="catatan">Data peminjaman disimpan di browser perangkat ini.</p>
+    </div>
+  </div>
+
+  <!-- Jendela Katalog Online -->
+  <div class="modal" id="modalKatalog" role="dialog" aria-modal="true" aria-labelledby="judulKatalog" hidden>
+    <div class="modal-isi">
+      <button type="button" class="modal-tutup" data-tutup aria-label="Tutup">&times;</button>
+      <h2 id="judulKatalog">Katalog Online</h2>
+      <p>Telusuri koleksi berdasarkan judul atau penulis, lalu pilih kategori untuk mempersempit hasil.</p>
+
+      <input type="text" id="katalogCari" class="penuh" placeholder="Ketik judul atau penulis...">
+      <div id="chipKategori" class="chip-bungkus"></div>
+
+      <p id="jumlahHasil" class="catatan"></p>
+      <div id="hasilKatalog" class="hasil-daftar"></div>
+
+      <div class="aksi-modal">
+        <a class="tombol" href="https://pustaka.pekanbaru.go.id/" target="_blank" rel="noopener">Buka Katalog Resmi</a>
+      </div>
+      <p class="catatan">Data koleksi di sini adalah contoh untuk keperluan tugas.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
